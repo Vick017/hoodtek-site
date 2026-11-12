@@ -1,0 +1,7 @@
+# Kept off the public repository on purpose.
+#
+# export.mjs reads the bot databases and names their tables; serve.mjs is
+# a local preview server. Neither is part of the published site.
+export.mjs
+serve.mjs
+*.tmp

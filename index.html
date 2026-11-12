@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>hoodtek — every call, on the record</title>
+  <meta name="description" content="Live results from the hoodtek signal bots on Robinhood Chain, Solana and BNB Chain. Every call they have made, and how far each one went.">
+  <meta name="color-scheme" content="dark light">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23199e70'/%3E%3Cpath d='M9 22V10h3v4.5h8V10h3v12h-3v-4.8h-8V22z' fill='%2306140e'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#results">Skip to results</a>
+
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#" aria-label="hoodtek home">
+        <span class="brand-mark" aria-hidden="true">h</span>
+        <span class="brand-name">hoodtek</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#results">Results</a>
+        <a href="#join">Join</a>
+        <!-- The X / Twitter slot. Filled in from site.config.js. -->
+        <span id="x-nav"></span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span><span id="updated">Loading live results…</span></p>
+        <h1>Every call, on the record.</h1>
+        <p class="lede">
+          The hoodtek bots watch new token launches around the clock and post what
+          they find to Telegram. This page shows every call they have made and how
+          far each one went — the ones that ran and the ones that did not.
+        </p>
+        <div class="hero-figure" id="hero-figure" hidden>
+          <span class="hero-number" id="hero-number">–</span>
+          <span class="hero-label">calls made in public, across <span id="hero-bots">two</span> live bots</span>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="#join">Join on Telegram</a>
+          <a class="button" href="#results">See the results</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="section" aria-labelledby="results-title">
+      <div class="wrap">
+        <h2 id="results-title">Results</h2>
+        <div class="tabs" role="tablist" aria-label="Choose a bot" id="tabs"></div>
+        <div id="panel" class="panel" role="tabpanel" tabindex="0" aria-live="polite">
+          <p class="muted">Loading…</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="join" class="section" aria-labelledby="join-title">
+      <div class="wrap">
+        <h2 id="join-title">Join</h2>
+        <p class="section-lede">Calls are posted to Telegram the moment a bot makes them.</p>
+        <div class="join-grid" id="join-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>
+        “Best since call” is the highest price recorded after a call, as a multiple
+        of the price at the call. It describes the chart, not a sale.
+        Figures above 100x are shown as 100x+.
+      </p>
+      <p>Not financial advice. Always DYOR.</p>
+    </div>
+  </footer>
+
+  <script src="site.config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
