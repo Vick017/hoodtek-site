@@ -342,7 +342,7 @@
   };
 
   function renderJoin() {
-    const cards = (data?.bots ?? [{ id: 'hoodtek', name: 'hoodtek' }, { id: 'soltek', name: 'SOLtek' }, { id: 'nancetek', name: 'nancetek' }])
+    const cards = (data?.bots ?? [{ id: 'hoodtek', name: 'hoodtek' }, { id: 'soltek', name: 'SOLtek' }])
       .map((bot) => {
         const url = config.join?.[bot.id] ?? null;
         return el('div', { class: 'card join-card' },
