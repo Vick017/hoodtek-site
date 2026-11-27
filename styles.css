@@ -1,48 +1,48 @@
 /*
  * hoodtek site styles.
  *
- * Dark first, because that is the brand; a light theme follows the
- * visitor's system setting and is its own set of steps rather than an
- * inversion. The single data colour was checked against both surfaces:
- * #199e70 on the dark surface and #0f8f61 on the light one each clear
- * 3:1, where the brighter #1baf7a managed only 2.74:1 on light.
+ * Charcoal and sand. Dark first, because that is the brand: a charcoal
+ * page with sand marks. A light theme follows the visitor's system
+ * setting: a sand page with charcoal ink and a deeper sand (bronze) for
+ * marks, since pale sand on a sand page cannot be seen. Contrast checked:
+ * #d4b98a on the dark surface 7.6:1, #8a6d3b on the light surface 4.3:1.
  *
- * Text never wears the data colour. Marks are green; numbers and labels
- * are ink.
+ * Text never wears the data colour. Marks are sand; numbers and labels
+ * are ink. Wins stay green (--good-text) so a gain still reads as a gain.
  */
 
 :root {
-  --page: #0d0d0d;
-  --surface: #1a1a19;
-  --surface-2: #222220;
-  --ink: #f0efec;
-  --ink-2: #c3c2b7;
-  --muted: #898781;
-  --grid: #2c2c2a;
-  --axis: #383835;
-  --border: #2c2c2a;
-  --data: #199e70;
-  --data-track: #17362c;
-  --data-wash: rgba(25, 158, 112, 0.14);
-  --button-ink: #06140e;
+  --page: #1f1f1f;
+  --surface: #2a2a29;
+  --surface-2: #323231;
+  --ink: #f2ebdd;
+  --ink-2: #cfc6b4;
+  --muted: #9a9283;
+  --grid: #3a3936;
+  --axis: #4a4844;
+  --border: #3a3936;
+  --data: #d4b98a;
+  --data-track: #4a4234;
+  --data-wash: rgba(212, 185, 138, 0.14);
+  --button-ink: #1f1f1f;
   --good-text: #3fcf8e;
   --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
 }
 
 @media (prefers-color-scheme: light) {
   :root {
-    --page: #f9f9f7;
-    --surface: #fcfcfb;
-    --surface-2: #f1f0ec;
-    --ink: #0b0b0b;
-    --ink-2: #52514e;
-    --muted: #6f6d68;
-    --grid: #e1e0d9;
-    --axis: #c3c2b7;
-    --border: #e1e0d9;
-    --data: #0f8f61;
-    --data-track: #d3ebe1;
-    --data-wash: rgba(15, 143, 97, 0.12);
+    --page: #efe6d4;
+    --surface: #f7f1e5;
+    --surface-2: #e8dcc5;
+    --ink: #222222;
+    --ink-2: #4a4741;
+    --muted: #6b655a;
+    --grid: #dccfb6;
+    --axis: #c4b598;
+    --border: #dccfb6;
+    --data: #8a6d3b;
+    --data-track: #e3d3b4;
+    --data-wash: rgba(138, 109, 59, 0.12);
     --button-ink: #ffffff;
     --good-text: #006300;
     --shadow: 0 12px 32px rgba(20, 20, 15, 0.12);
